@@ -6,7 +6,7 @@
 
 ## Empfehlung
 
-## Wishlist
+## Watchlist
 
 ## News
 
