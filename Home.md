@@ -1,5 +1,5 @@
 # Willkommen im Wiki des Repositories WBA2KnappeYilmaz
-Auf dieser und den folgenden Seiten, werden wir Euch Stück für Stück durch unseren gesamten Projekt-Prozess führen, um euch einen guten Überblick über unser Projekt verschaffen. 
+Auf dieser und den folgenden Seiten, möchten wir Euch Stück für Stück durch die Entstehung unseres Projektes führen und euch einen Überblick über unsere Arbeitsschritte und deren zugehörigen Gedanken verschaffen. 
 
 **Dieses Projekt befindet sich noch in der Entwicklung. Es wird sich also sowohl an den Modellen als auch an der textlichen Ausarbeitung noch viel ändern.**
 
