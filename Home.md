@@ -4,7 +4,7 @@ Auf dieser und den folgenden Seiten, werden wir Euch Stück für Stück durch un
 **Dieses Projekt befindet sich noch in der Entwicklung. Es wird sich also sowohl an den Modellen als auch an der textlichen Ausarbeitung noch viel ändern.**
 
 ## Die Idee
-Eine Idee für unser Projekt zu finden war nicht schwer da wir im Vorfeld des Projektes bereits eine konkrete Idee hatten was wir umsetzten möchten. Zu dieser Idee haben wir dann noch ein Problemszenario entwickelt in welchem wir uns auch schon über die ersten Funktionalitäten Gedanken gemacht haben.
+Eine Idee für unser Projekt zu finden war nicht schwer da wir im Vorfeld des Projektes bereits eine konkrete Idee hatten was wir umsetzten möchten. Zu dieser Idee haben wir dann noch ein [Problemszenario](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Problemszenario) entwickelt in welchem wir uns auch schon über die ersten Funktionalitäten Gedanken gemacht haben.
 
 * *Der Grundgedanken hinter dem Projekt war, das wir einen Service erstellen den wir auch selber nutzen wollen.*
 
