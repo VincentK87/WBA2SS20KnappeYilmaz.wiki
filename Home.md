@@ -7,3 +7,7 @@ Auf dieser und den folgenden Seiten, werden wir Euch Stück für Stück durch un
 Eine Idee für unser Projekt zu finden war nicht schwer da wir im Vorfeld des Projektes bereits eine konkrete Idee hatten was wir umsetzten möchten. Zu dieser Idee haben wir dann noch ein Problemszenario entwickelt in welchem wir uns auch schon über die ersten Funktionalitäten Gedanken gemacht haben.
 
 * *Der Grundgedanken hinter dem Projekt war, das wir einen Service erstellen den wir auch selber nutzen wollen.*
+
+## Domänenmodell
+
+Anhand unseres bereits erstellen Problemszenarios haben wir dann ein [Domänenmodell] entwickelt, welches durch mehrere Iterationschritte immer weiter verfeinert wurde.
