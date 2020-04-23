@@ -63,7 +63,11 @@ REST-API von Newsapi.org
     <td>application/json</td>
   </tr>
 </table>
-REST-API für die Aktienwerte und Kennzahlen
+
+***
+
+REST-API von Alpha Vantage für die Realtime Aktienwerte und Kennzahlen
+
 <table>
   <tr>
     <th>Ressource</th>
