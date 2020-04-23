@@ -35,9 +35,9 @@ Resource | Methode | Semantik | content-type <br> (req)| content-type<br> (res)|
 /news/?<br>tag=filter|GET|Filtert News<br> nach einem<br> bestimmten<br> Tag||application/json|200 (OK)<br>404 (Not Found)<br>400 (Bad Request)
 
 Weitere Statuscodes bei bedarf<br>
-303 - See Other bei Konzeptressource<br>
-410 - Gone Resource umgezogen.<br>
-415 - Unsupported Media Type <br>
+ 303 - See Other bei Konzeptressource<br>
+ 410 - Gone Resource umgezogen.<br>
+ 415 - Unsupported Media Type <br>
 
 # Ressourcen
 
