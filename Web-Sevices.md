@@ -1,5 +1,14 @@
 für die 
 REST SPEZIFIKATIONEN
+
+***
+++<table>
+  <tr>
+    <th>Ressource</th>
+    <th>Methode</th>
+    <th>Semantik</th>
+    <th></th>
+  </tr>
 News-Dienst Extern 				newsapi.org
 				
 Ressource	Methode	Semantik	Content-Type (req)	Content-Type (res)
