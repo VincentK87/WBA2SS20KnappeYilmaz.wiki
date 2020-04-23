@@ -1,6 +1,8 @@
 Es werden zwei Webservices benutzt
 
 
+***
+
 REST-API von Newsapi.org   
 
 <table>
@@ -58,6 +60,72 @@ REST-API von Newsapi.org
     <td>GET</td>
     <td>Api Schlüssel</td>
     <td>"md5</td>
+    <td>application/json</td>
+  </tr>
+</table>
+REST-API für die Aktienwerte und Kennzahlen
+<table>
+  <tr>
+    <th>Ressource</th>
+    <th>Methode</th>
+    <th>Semantik</th>
+    <th>Content-Type (req)</th>
+    <th>Content-Type (res)</th>
+  </tr>
+  <tr>
+    <td>/query?function=TIME_SERIES_INTRADAY&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>Serie von Tages Kursen und Volumen</td>
+    <td>Querry parameter "String"<br></td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=TIME_SERIES_WEEKLY&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>Serie von Wochen Kurse für ein bestimmtes Wertpapier</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=TIME_SERIES_MONTHLY&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>Serie von Monats Kurse für ein bestimmtes Wertpapier</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=SYMBOL_SEARCH&amp;amp;keywords=</td>
+    <td>GET</td>
+    <td>Wertpapier Suche</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=SMA&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>SMA ( Der Gleitende Durchschnitt:Trend) einer Aktien</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=RSI&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>RSI (Relative Stärke Index:0 bis 100 Skala)einer Aktie</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function=OBV&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>OBV(On-balance volume:indikator setzt den Preis und das Volumen zueinander in Beziehung) einer Aktie</td>
+    <td>Querry parameter "String"</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>/query?function={..}&amp;amp;symbol=</td>
+    <td>GET</td>
+    <td>{funktion}weitere Indikatoren zur technischen Chartanalyse einer Aktie</td>
+    <td>Querry parameter "String"</td>
     <td>application/json</td>
   </tr>
 </table>
