@@ -3,7 +3,7 @@ Es werden zwei Webservices benutzt
 
 ***
 
-REST-API von Newsapi.org   
+REST-API von Newsapi.org für die Nachrichten    
 
 <table>
   <tr>
@@ -63,6 +63,14 @@ REST-API von Newsapi.org
     <td>application/json</td>
   </tr>
 </table>
+https://newsapi.org/
+
+HTTP status codes und Meldungen<br>
+* 200 - OK.<br>
+* 400 - Bad Request.<br> 
+* 401 - Unauthorisiert  <br>
+* 429 - Too Many <br>      
+* 500 - Server Error <br>
 
 ***
 
@@ -133,3 +141,4 @@ REST-API von Alpha Vantage für die Realtime Aktienwerte und Kennzahlen
     <td>application/json</td>
   </tr>
 </table>
+https://www.alphavantage.co/
