@@ -1,1 +1,0 @@
-![Domänenmodell](https://raw.githubusercontent.com/VincentK87/WBA2SS20KnappeYilmaz/cf8c1f57c4a03c8d16d000458bf122adae25f7fc/Abgabe%20f%C3%BCr%20Meilensteine/MS1/KnappeYilmaz_Dom%C3%A4nenmodell.svg)
