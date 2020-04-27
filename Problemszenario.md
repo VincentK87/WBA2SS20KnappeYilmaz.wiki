@@ -13,3 +13,5 @@ User können Aktien entweder einzeln beobachten oder in eigens dafür angelegten
 Die beobachteten Aktien können entweder separat über verschiedenen Einstellungen Gewinn- bzw. Verlustwarnungen oder einen Bericht für ein bestimmtes Intervall als Push-Benachrichtigung versenden.
 
 Um es dem User zu vereinfachen seinen Handel weiter auszubauen, soll das System Empfehlungen für Aktien herausgeben die sich ähnlich wie die bereits beobachteten Aktien verhalten.
+
+Die Aktienanalyse soll über die Methoden der Fundamentaldaten-Analyse hinausgehend, leicht verständlich sein, und durch Anbindungen von News und Social-Media eine Empfehlung generiert.
