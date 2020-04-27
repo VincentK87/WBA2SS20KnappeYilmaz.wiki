@@ -10,4 +10,4 @@ Eine Idee für unser Projekt zu finden war nicht schwer da wir im Vorfeld des Pr
 
 ## Domänenmodell
 
-Anhand unseres bereits erstellen Problemszenarios haben wir dann ein ![Domänenmodell]https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Dom%C3%A4nemodell) entwickelt, welches durch mehrere Iterationschritte immer weiter verfeinert wurde.
+Anhand unseres bereits erstellen Problemszenarios haben wir dann ein ![Domänenmodell](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Modelle) entwickelt, welches durch mehrere Iterationschritte immer weiter verfeinert wurde.
