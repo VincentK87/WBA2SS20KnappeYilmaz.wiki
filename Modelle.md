@@ -9,7 +9,7 @@ Unsere Hauptdomänen sind:
 
 Wie sich bei weiteren Überlegungen feststellen lässt, kann man der Domäne Aktie noch weitere Attribute hinzufügen. Allerdings haben wir uns bewusst nur für die uns am wichtigsten erscheinenden Attributen entschieden um den Rahmen des zeitlich möglichen nicht zu sprengen.
 
-![Domänenmodell - Version 1.0](https://raw.githubusercontent.com/VincentK87/WBA2SS20KnappeYilmaz/22f238223b2d34d7f4d0b44d54032012ed49f89c/Abgabe%20f%C3%BCr%20Meilensteine/MS1/KnappeYilmaz_Dom%C3%A4nenmodell.svg)
+![Domänenmodell - Version 1.1](https://raw.githubusercontent.com/VincentK87/WBA2SS20KnappeYilmaz/ea9a23d65d9a8784ecddffc4af66c868c21e995e/Artefakte/KnappeYilmaz_Dom%C3%A4nenmodell.svg)
 
 ## Concept-Map
 **Was ist eine Concept-Map?**
