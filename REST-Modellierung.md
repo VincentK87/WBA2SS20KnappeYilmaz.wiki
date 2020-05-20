@@ -16,6 +16,7 @@ Resource | Methode | Semantik | content-type <br> (req)| content-type<br> (res)|
 /shares/?<br>name=search|GET|Aktien-Liste<br>wird nach<br>bestimmten<br>Parameter<br>durchsucht||application/json|200 (OK)<br>404 (Not Found)<br>400 (Bad Request)
 /shares/?<br>tag=filter|GET|Filtert Aktien<br>nach einem<br>bestimmten Tag||application/json|200 (OK)<br>404 (Not Found)<br>400 (Bad Request)
 /shares/:shareID|GET|Gibt Information<br>zu einer<br>bestimmten<br>Aktie zurück||application/json|200 (OK)<br>404 (Not Found)<br>400 (Bad Request)
+/shares/:shareID/:chart|GET|Aktuelle Aktienkurs<br>Chart<br>bestimmten<br>Aktie zurück||application/json|200 (OK)<br>404 (Not Found)<br>400 (Bad Request)
 
 ## Watchlists
 Resource | Methode | Semantik | content-type <br> (req)| content-type<br> (res)| status code
