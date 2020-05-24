@@ -3,7 +3,7 @@ REST SPEZIFIKATIONEN
 ## Users
 Resource | Methode | Semantik | content-type <br> (req)| content-type<br> (res)| status code
 ---------|---------|----------|-------------------|--------------------|------------
-/users| GET| Liefert<br> Einstellungsmöglichkeiten<br> für das Benutzerprofil | | application/json| 200 (OK)<br> 404 (Not Found)<br> 400 (Bad Request)
+/users| GET| Liefert<br> Einstellungs-<br>möglichkeiten<br> für das Benutzerprofil | | application/json| 200 (OK)<br> 404 (Not Found)<br> 400 (Bad Request)
 
 ## Users - noch nicht umgesetzt
 Resource | Methode | Semantik | content-type <br> (req)| content-type<br> (res)| status code
