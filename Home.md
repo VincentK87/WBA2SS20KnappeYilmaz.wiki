@@ -29,5 +29,5 @@ Der nächste Schritt beinhaltete die ersten Gedanken zum architekturellen Aufbau
 Die Verwendung von Node.js war als Vorgabe für die Projektarbeit gegeben. Bei Node.js handelt es um eine Plattformübergreifende Open-Source-JavaScript-Laufzeitumgebung, die JavaScript-Code außerhalb eines Webbrowsers ausführen kann. Mehr zu den verwendeten Modulen und deren Funktionen ist im Bereich Node.js Module zu finden.
 
 ## Anwendungslogik
-Eine Beschreibung der Anwendungslogik ist im Bereich „Anwendungslogik“ zu finden. Dabei haben wir uns an die Definition aus dem Wikipedia Eintrag für [Geschäftslogik](https://de.wikipedia.org/wiki/Gesch%C3%A4ftslogik#:~:text=Gesch%C3%A4ftslogik%20(englisch%20business%20logic%2C%20auch,technischen%20Implementierung%20zum%20Ziel%20hat) gehalten.
+Eine Beschreibung der Anwendungslogik ist im Bereich „Anwendungslogik“ zu finden. Dabei haben wir uns an die Definition aus dem Wikipedia Eintrag für [Geschäftslogik](https://de.wikipedia.org/wiki/Gesch%C3%A4ftslogik) gehalten.
  
