@@ -29,8 +29,4 @@ Der Umfang den finnhub.org bietet ist sehr umfangreich und umfasst ebenfalls ein
 
 ## Funktionen die wir benötigen
 
-Genau wie bei newsapi.org werden wir uns im Rahmen des Projektes, aus zeitlichen Gründen nur mit einem geringen Teil der Möglichkeiten des Services befassen können. Später wäre es Sinnvoll, andere Funktionen für ein genaueres Ergebnis hinzuzufügen.
- 
-
-
-
+Genau wie bei newsapi.org werden wir uns im Rahmen des Projektes, aus zeitlichen Gründen nur mit einem geringen Teil der Möglichkeiten des Services befassen können. Konkret werden wir erst einmal nur die [Company Profile 2](https://finnhub.io/docs/api#company-profile2) Funktion nutzen. Später wäre es Sinnvoll, andere Funktionen für ein genaueres Ergebnis hinzuzufügen.
