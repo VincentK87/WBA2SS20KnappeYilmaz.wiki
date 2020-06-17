@@ -2,7 +2,7 @@
 * [Problemszenario](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Problemszenario)
 * [Domänenmodell](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Dom%C3%A4nenmodell)
   * [ältere Versionen](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/%C3%A4ltere-Modelle)
-* Externe Webservices
+* [Externer Webservice](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Externe-Webservices)
 * Ressourcen
 * Architektur
 * Node.js Module
