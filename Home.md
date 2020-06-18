@@ -33,4 +33,4 @@ Eine Beschreibung der Anwendungslogik ist im Bereich [Anwendungslogik ](https://
 
 ## Datenstrukturen
 
-Zum Thema Datenstrukturen haben wir uns erste Gedanken gemacht und waren erst einmal der Meinung, dass wir diese für den Anfang so einfach wie möglich halten wollten. Mehr dazu und ein paar Beispiele für uns erste erste Datenstrukturen sind im Bereich [Datenstrukturen ](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Datenstruktur)zu finden. 
+Zum Thema Datenstrukturen haben wir uns erste Gedanken gemacht und waren erst einmal der Meinung, dass wir diese für den Anfang so einfach wie möglich halten wollten. Mehr dazu und ein paar Beispiele für die ersten Datenstrukturen sind im Bereich [Datenstrukturen ](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Datenstruktur)zu finden. 
