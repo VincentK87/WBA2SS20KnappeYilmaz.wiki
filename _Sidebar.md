@@ -5,6 +5,7 @@
   * [ältere Versionen](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/%C3%A4ltere-Modelle)
 * [Externer Webservice](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Externe-Webservices)
 * [Ressourcen](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Ressourcen)
+  * [ältere Version](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Ressourcen)
 * [Architektur](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Architektur)
 * [Node.js Module](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Node.js-Module)
 * [Anwendungslogik](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Anwendungslogik)
