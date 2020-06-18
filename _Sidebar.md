@@ -7,5 +7,5 @@
 * Ressourcen
 * Architektur
 * Node.js Module
-* Anwendungslogik
+* [Anwendungslogik](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Anwendungslogik)
 * Datenstruktur
