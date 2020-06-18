@@ -4,7 +4,7 @@ Die Hauptfunktion unseres Services ist die Bewertung von Aktien anhand von aktue
 
 ## Funktionsweise
 
-1. Suche nach Nachrichten über bestimmte Aktie
+1. Suche nach Nachrichten über eine bestimmte Aktie
 2. Durchsuchen der gefundenen Nachrichten nach Schlagwörtern
 3. Vergleich ob schlechte - oder gute Nachrichten überwiegen
 4. Ausgabe einer Empfehlung
