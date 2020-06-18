@@ -5,5 +5,3 @@
 ## News
 
 ## Aktien
-
-## Watchlists
