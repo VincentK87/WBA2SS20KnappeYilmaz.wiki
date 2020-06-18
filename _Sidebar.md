@@ -8,4 +8,4 @@
 * Architektur
 * [Node.js Module](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Node.js-Module)
 * [Anwendungslogik](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Anwendungslogik)
-* Datenstruktur
+* [Datenstruktur](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Datenstruktur)
