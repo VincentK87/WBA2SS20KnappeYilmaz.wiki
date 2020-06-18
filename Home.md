@@ -30,4 +30,7 @@ Die Verwendung von [Node.js](https://nodejs.org/en/) war als Vorgabe für die Pr
 
 ## Anwendungslogik
 Eine Beschreibung der Anwendungslogik ist im Bereich [Anwendungslogik ](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Anwendungslogik) zu finden. Dabei haben wir uns an die Definition aus dem Wikipedia Eintrag für [Geschäftslogik](https://de.wikipedia.org/wiki/Gesch%C3%A4ftslogik) gehalten.
- 
+
+## Datenstrukturen
+
+Zum Thema Datenstrukturen haben wir uns erste Gedanken gemacht und waren erst einmal der Meinung, dass wir diese für den Anfang so einfach wie möglich halten wollten. Mehr dazu und ein paar Beispiele für uns erste erste Datenstrukturen sind im Bereich [Datenstrukturen ](https://github.com/VincentK87/WBA2SS20KnappeYilmaz/wiki/Datenstruktur)zu finden. 
