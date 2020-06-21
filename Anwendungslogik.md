@@ -7,6 +7,7 @@ Die Hauptfunktion unseres Services ist die Bewertung von Aktien anhand von aktue
 1. Suche nach Nachrichten über eine bestimmte Aktie
 2. Durchsuchen der gefundenen Nachrichten nach Schlagwörtern
 3. Vergleich ob schlechte - oder gute Nachrichten überwiegen
+4. Betrachtung des RSI, (Für positive Bewertung muss Wert < 30% sein.)
 4. Ausgabe einer Empfehlung
 
 # Client
