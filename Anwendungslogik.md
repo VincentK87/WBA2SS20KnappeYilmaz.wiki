@@ -13,4 +13,6 @@ Die Hauptfunktion unseres Services ist die Bewertung von Aktien anhand von aktue
 
 # Client
 
+Bei der Anwendungslogik des Clients werden sowohl Daten zur Person wie E-Mail-Adresse, Nickname und Passwort ermittelt, sowie Daten zum Trading verhalten. Dargestellt durch "Börsenweisheiten". Auf Grundlage der persönlichen Präferenzen sowie den von der Server-Logik ausgegebenen Kaufempfehlung, wird ein detaillierteres Bild der Kaufoption deutlich. Beim Erstellen des User-Accounts wird außerdem eine erste leere Watchlist angelegt, welche mit dem Useraccount verbunden ist. Dadurch das wir keine Personenbezogenen Daten auf beziehungsweise an den Server schicken, bleiben Die Daten bestmöglich vor dem Zugriff unbefugter geschützt.
+
 ## Funktionweise
