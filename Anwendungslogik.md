@@ -1,6 +1,6 @@
 # Server
 
-Die Hauptfunktion unseres Services ist die Bewertung von Aktien anhand von aktuellen Nachrichten. Das bedeutet, dass Nachrichten über Aktien für die sich der Benutzer interessiert, nach bestimmten Wörtern beziehungsweise Phrasen durchsucht werden. Je nach Ergebnis wird dann eine kauf Empfehlung oder ein Widerrat ausgesprochen.
+Die Hauptfunktion unseres Services ist die Bewertung von Aktien anhand von aktuellen Nachrichten und der Auswertung des RSI. Das bedeutet, dass Nachrichten über Aktien für die sich der Benutzer interessiert, nach bestimmten Wörtern beziehungsweise Phrasen durchsucht werden. Gleichzeitig fließt der Relative Stärke-Index (RSI) ebenfalls als Faktor für die Berwertung mit ein. Je nach Ergebnis wird dann eine kauf Empfehlung oder ein Widerrat ausgesprochen.
 
 ## Funktionsweise
 
